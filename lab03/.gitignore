@@ -1,0 +1,18 @@
+# 原始邮件、私人附件和登录信息仅保留在本地。
+private_data/
+attachments/
+attachments_playwright/
+.env
+config.ini
+.auth/
+playwright/.auth/
+auth.json
+state.json
+*storage_state*.json
+user-data/
+__pycache__/
+.ipynb_checkpoints/
+*.crdownload
+
+# 本实验只交 Playwright 一版：未选版本的空报告模板不上传
+实验报告-Selenium版.md
